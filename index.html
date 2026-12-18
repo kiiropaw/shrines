@@ -1,1 +1,299 @@
-shrines
+<style>
+
+:root{
+    /* OKLCH Color System for accurate colors */
+  /* Color Variables */
+  --bg: #FF6699;
+  --bg-dark: #FF3881;
+  --bottom-glow:#FFC2ED;
+  --top-glow: #ffc9d9;
+  --bg-img: url("image/gif-v2.gif") ;
+
+  
+  }
+
+ body, a, a:hover {
+ cursor: url("image/charocursor.gif") 0 0, default !important; }
+ 
+ body{
+   
+   
+    background-color: #FF6699;
+
+background-image: var(--bg-img);
+background-attachment: fixed;
+ background-position: center;
+background-size: cover;
+ 
+ 
+ background-blend-mode: screen;
+   text-shadow: 1px 1px 1px #960b4c;
+    color: white;
+    font-family: "Bitcount Single";
+    font-weight:500;
+    text-align: justify;
+}
+
+
+  @font-face{
+      font-family: "Bitcount Single";}
+::selection {
+  background:pink;
+color:#e000c3;
+
+}
+
+a{
+  color:#c5ffe3;
+  letter-spacing:1px;
+}
+a:hover{
+  color:#BD0A7D;
+}
+
+hr{
+  color:#FF3877;
+  border-top:1px solid #FF3877;
+  border-left:none;
+  border-right:none;
+  border-bottom:none;
+  width:70%;
+}
+
+h1{
+  text-transform:uppercase;
+  text-align: center;
+  background: linear-gradient(to bottom, 
+    #c5ffe3 0%, 
+    #1fbf74 55%,
+    #009a85 55%, 
+    #287a5b 100%
+);
+  font-size:1.2em;
+  padding:1px;
+  border-radius: 14px;
+  font-weight: bold;
+  letter-spacing:2px;
+  box-shadow: 0 4px 4px #116357;
+    text-shadow: 2px 2px 1px #116357;
+}
+
+h2{
+  text-transform:uppercase;
+  background: linear-gradient(to bottom, 
+    #c5ffe3 0%, 
+    #1fbf74 55%,
+    #009a85 55%, 
+    #287a5b 100%
+);
+border-radius: 14px;
+  font-size:1em;
+  padding:1px;
+  padding-top: 4px;
+  color:white;
+  letter-spacing:2px;
+  text-shadow: 2px 2px 1px #116357;
+  box-shadow: 0 4px 4px #116357;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+span{
+  font-weight:bold;
+}
+
+
+
+.body{
+ margin: 0 auto;
+  width:900px;
+  /*background-image:url("https://cinni.net/fruitykitty/layout/nana-bg-1.png"); */
+  background-size:100% 100%;
+  background-repeat:no-repeat;
+  height:650px;
+  margin-top:30px;
+}
+
+.layoutimg{
+  margin:0 auto;
+  width:100%;
+  height:auto;
+  position:relative;
+  z-index:0;
+}
+
+.content{
+  z-index:1;
+  position:relative;
+  float:right;
+  width:60%;
+  align:top;
+  padding:10px;
+  height:675px;
+  margin-top:30px;
+
+}
+
+.header{
+  background:
+    linear-gradient(to bottom, 
+    white 0%, 
+    #FFB3CE 55%, 
+    #FF6699 55%,
+    #FFB3CE  100%
+    ) ;
+    
+  border: 1px solid #FF6699;
+  border-radius: 14px;
+  box-shadow: 0 1px 1px #FF3881;
+  
+  
+  padding:5px;
+  margin:5px;
+  font-size:1.3em;
+    color:#009a85;
+  text-align:center;
+  text-shadow: 2px 2px 3px white;
+}
+
+.nav{
+  
+   /* Base Styling */
+  background-color: var(--bg-darl);
+  background:
+    linear-gradient(to bottom, 
+    var(--top-glow), 
+    var(--bg), 
+    var(--bg-dark) 80%,
+    var(--bottom-glow)
+    ) ;
+
+  border: 1px solid var(--bg-dark);
+  border-radius: 14px;
+  box-shadow: 0 1px 1px #FF3881;
+  
+  padding:5px;
+  margin:5px;
+  font-size:.9em;
+  text-shadow: 2px 2px 1px #116357;
+  
+}
+.nav a{
+  margin:1px;
+  padding:1px;
+}
+
+.blog{
+ 
+  /* Base Styling */
+  background-color: var(--bg-darl);
+  background:
+    linear-gradient(to bottom, 
+    var(--top-glow), 
+    var(--bg), 
+    var(--bg-dark) 80%,
+    var(--bottom-glow)
+    ) ;
+
+  border: 1px solid var(--bg-dark);
+  border-radius: 14px;
+  box-shadow: 0 4px 4px #FF3881;
+  
+  padding:5px;
+  Margin:5px;
+  font-size:.9em;
+  height:70%;
+  overflow: auto;
+ 
+  
+}
+
+
+
+.blog img{
+width:auto;
+  max-width:80%;
+  height:auto;
+  margin:3px;
+
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    }
+
+li:before {
+    content: "â˜… ";
+    }
+ 
+    li a:hover {
+        color: #B90035;
+        text-decoration: underline;
+    }
+  
+
+.footer{
+  text-align:right;
+  font-size:.6em;
+  padding:0;
+  margin:5px;
+  color:#e2bfe2;
+}
+
+.footer a{
+  color:pink;
+  background:none;
+  
+  
+}
+
+.icon{
+  width:100px;
+  height:100px;
+  border:1px solid #be778d;
+  float:right;
+  padding:1px;
+  margin:5px;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+width: 12px;
+height: 12px;
+background: #FF3881;
+border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+   background: #fcf1f6;
+border-radius: 10px;
+width: 0px;
+border: 1px dotted #FF3881;
+}
+::-webkit-scrollbar-thumb {
+background: linear-gradient(to bottom, 
+    #FFC2ED, 
+   #FF3881) ;
+border: 1px dotted #FF3881;
+border-radius: 10px;
+}
+
+    @media screen and (max-aspect-ratio:16/9) {
+      .body{
+        width:400px;
+    /*background-image:url("https://cinni.net/fruitykitty/layout/nana-bg-1.png"); */
+  height:600px;
+    margin-top:10px;
+      }
+      body{
+        height:100%;
+      }
+      .content{
+      width:95%;
+      height:590px;
+          margin-top:75px;
+      }
+    } 
+
+  </style>
