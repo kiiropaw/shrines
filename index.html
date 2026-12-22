@@ -18,37 +18,32 @@ font-size: 17px;
 font-style: normal;
 }
 
-  .container {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+main /*this is where your boxes will learn how to behave, this is your parent box*/
+{display:grid;
+  background-color: gray;
+ grid-template-rows:1fr;
+  color: black;
+ font-size: 18px;
+  border: 3px solid black;
   margin: auto;
+  width: 985px;
   height: fit-content;
-display: flex;
-  justify-content: center;
-  align-items: center;
-   
 }
 
   .box1
-{background-color: #7d9d8c;
-border: 3px solid black;
- width: 400px;
-height: fit-content;
-text-align: center;
- padding: 5px;
- 
+{display: grid;
+ gap: 5px;
+ grid-template-columns: 1fr 1fr;
+ background-color: gray;
+ border:3px dashed gray;
+ height: 300px;
 }
-  </style>
 
-  <container class="container">
-  hi!
-  </div></container>
+  <main>
 
-  <div class="box1">
-  
+<div class="box1">
+
   </div>
-
-    <body>
-    
-  </body>
+  
 </html>
+</body>
